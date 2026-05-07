@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Dokument>
+  <Meta>
+    <DocumentTitle>Testbekendtgørelse</DocumentTitle>
+    <Number>1</Number>
+    <Year>2026</Year>
+    <DiesSigni>2026-01-15</DiesSigni>
+  </Meta>
+  <DokumentIndhold>
+    <Kapitel localId="1">
+      <Explicatus>Kapitel 1</Explicatus>
+      <Rubrica><Linea><Char>Indledning</Char></Linea></Rubrica>
+      <ParagrafGruppe>
+        <Rubrica><Linea><Char>Formål</Char></Linea></Rubrica>
+        <Paragraf localId="1">
+          <Explicatus>§ 1.</Explicatus>
+          <Stk>
+            <Exitus><Linea><Char>Denne bekendtgørelse fastsætter regler om test.</Char></Linea></Exitus>
+          </Stk>
+        </Paragraf>
+        <Paragraf localId="2">
+          <Explicatus>§ 2.</Explicatus>
+          <Stk>
+            <Exitus><Linea><Char>En elev har ret til</Char></Linea></Exitus>
+            <Exitus>
+              <Index>
+                <Indentatio formaInd="Nummer">
+                  <Explicatus>1)</Explicatus>
+                  <Exitus><Linea><Char>at blive hørt og</Char></Linea></Exitus>
+                </Indentatio>
+                <Indentatio formaInd="Nummer">
+                  <Explicatus>2)</Explicatus>
+                  <Exitus><Linea><Char>at få begrundelse.</Char></Linea></Exitus>
+                </Indentatio>
+              </Index>
+            </Exitus>
+          </Stk>
+          <Stk>
+            <Explicatus>Stk. 2.</Explicatus>
+            <Exitus><Linea><Char>Stk. 1 gælder også for kursister.</Char></Linea></Exitus>
+          </Stk>
+        </Paragraf>
+      </ParagrafGruppe>
+    </Kapitel>
+  </DokumentIndhold>
+</Dokument>

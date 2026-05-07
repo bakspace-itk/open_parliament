@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:uvm.dk)",
+      "WebFetch(domain:www.retsinformation.dk)",
+      "WebSearch",
+      "Bash(curl -sS -L -A \"Mozilla/5.0 OpenParliament/0.1 \\(research\\)\" -o /tmp/bek497.html -w \"status=%{http_code} size=%{size_download} ctype=%{content_type}\\\\n\" \"https://www.retsinformation.dk/eli/lta/2017/497\")",
+      "Bash(curl -sS -L -A \"Mozilla/5.0\" -o /tmp/lookup.json -w \"status=%{http_code}\\\\n\" \"https://www.retsinformation.dk/api/document/accn/B20260028305\")",
+      "Read(//tmp/**)",
+      "Bash(awk '/<Kapitel/,/<\\\\/Kapitel>/' /tmp/bek497.xml)",
+      "Bash(python -c ' *)",
+      "Bash(curl -sS -L -A \"Mozilla/5.0\" -o c:/dev/open_parliament/data/_raw_bek497.xml \"https://www.retsinformation.dk/eli/lta/2017/497/xml\")",
+      "Bash(pip install *)",
+      "Bash(python -m pytest backend/tests/test_ingest_parser.py -v)"
+    ]
+  }
+}
